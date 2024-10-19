@@ -35,7 +35,7 @@
 - Výhody: Bezpečnější a efektivnější než SharedPreferences, podporuje i složitější datové struktury.
 - Nevýhody: Novější technologie, tudíž menší komunita a méně podpory než u tradičních metod.
 
-## 7. Cloud-based storage**
+## 7. Cloud-based storage
 - Popis: Ukládání dat v cloudu (např. Firebase, Google Drive).
 - Použití: Pro synchronizaci a ukládání dat na vzdálených serverech.
 - Výhody: Přístup k datům odkudkoliv, snadná synchronizace mezi zařízeními.
